@@ -1,0 +1,665 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Tahoma, Arial, sans-serif;
+}
+
+
+body{
+
+    color:white;
+    background:#020617;
+
+}
+
+
+/* ================= الصفحات ================= */
+
+.page{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:30px;
+
+}
+
+
+
+
+
+/* ================= الترحيب ================= */
+
+
+#welcome{
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,.65),
+        rgba(0,0,0,.65)
+    ),
+    url("images/Brazel.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+}
+
+
+
+.welcome-box{
+
+    width:800px;
+
+    text-align:center;
+
+    padding:50px;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:30px;
+
+    border:1px solid rgba(255,255,255,.3);
+
+}
+
+
+
+.welcome-box h1{
+
+    color:#ffd700;
+
+    font-size:55px;
+
+    margin-bottom:20px;
+
+    text-shadow:0 0 20px gold;
+
+}
+
+
+
+.welcome-box h2{
+
+    font-size:35px;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.welcome-box p{
+
+    font-size:22px;
+
+    line-height:40px;
+
+}
+
+
+
+.cup{
+
+    font-size:120px;
+
+    margin:25px;
+
+    animation:float 2s infinite alternate;
+
+}
+
+
+
+@keyframes float{
+
+from{
+
+        transform:translateY(0);
+
+    }
+
+    to{
+
+        transform:translateY(-20px);
+
+    }
+
+}
+
+
+
+
+
+/* ================= الزرار ================= */
+
+
+button{
+
+    background:#ffd700;
+
+    color:#111;
+
+    border:none;
+
+    padding:18px 45px;
+
+    border-radius:15px;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+
+button:hover{
+
+    transform:scale(1.08);
+
+    box-shadow:0 0 30px gold;
+
+}
+
+
+
+
+
+
+/* ================= التسجيل ================= */
+
+
+/* ================= إنشاء الحساب ================= */
+
+
+#register{
+
+    display:none;
+
+    background:
+
+    linear-gradient(
+        rgba(0,0,0,.75),
+        rgba(0,0,0,.75)
+    ),
+
+    url("images/Brazel.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+}
+
+
+
+/* صندوق التسجيل */
+
+.register-box{
+
+    width:600px;
+
+    padding:45px;
+
+    text-align:center;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(18px);
+
+    border-radius:35px;
+
+    border:1px solid rgba(255,255,255,.3);
+
+    box-shadow:
+
+    0 20px 50px rgba(0,0,0,.6);
+
+}
+
+
+
+/* العنوان */
+
+.register-box h2{
+
+    font-size:45px;
+
+    color:#ffd700;
+
+    margin-bottom:15px;
+
+    text-shadow:0 0 15px gold;
+
+}
+
+
+
+.register-box p{
+
+    font-size:20px;
+
+    color:#eee;
+
+    margin-bottom:30px;
+
+}
+
+
+
+/* الفورم صفين */
+
+
+form{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:20px;
+
+}
+
+
+
+/* الخانات */
+
+
+input{
+
+    width:100%;
+
+    padding:18px;
+
+    border-radius:15px;
+
+    border:none;
+
+    outline:none;
+
+    font-size:17px;
+
+    background:rgba(255,255,255,.9);
+
+    transition:.3s;
+
+}
+
+
+
+input:focus{
+
+    transform:scale(1.03);
+
+    box-shadow:
+
+    0 0 15px #ffd700;
+
+}
+
+
+
+
+
+/* الزر */
+
+
+form button{
+
+    grid-column:1 / 3;
+
+    margin-top:15px;
+
+}
+
+
+
+button{
+
+    background:
+
+    linear-gradient(
+        45deg,
+        #ffd700,
+        #ff9900
+    );
+
+    color:#111;
+
+    border:none;
+
+    padding:18px;
+
+    border-radius:18px;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+}
+
+
+
+button:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:
+
+    0 10px 30px gold;
+
+}
+
+
+
+
+
+/* الرسائل */
+
+
+#registerMessage{
+
+    grid-column:1 / 3;
+
+    margin-top:20px;
+
+    padding:15px;
+
+    border-radius:15px;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    display:none;
+
+}
+
+
+/* رسالة الخطأ */
+
+.error-message{
+
+    display:block !important;
+
+    background:rgba(255,0,0,.2);
+
+    color:#ff7777;
+
+    border:1px solid #ff5555;
+
+}
+
+
+/* رسالة النجاح */
+
+.success-message{
+
+    display:block !important;
+
+    background:rgba(0,255,120,.2);
+
+    color:#00ff88;
+
+    border:1px solid #00ff88;
+
+}
+
+
+
+
+
+
+/* الموبايل */
+
+
+@media(max-width:700px){
+
+
+    .register-box{
+
+        width:95%;
+
+        padding:30px;
+
+    }
+
+
+
+    form{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+
+    form button,
+
+    #registerMessage{
+
+        grid-column:1;
+
+    }
+
+
+}
+
+
+
+
+
+/* ================= صفحة التصويت ================= */
+
+
+#prediction{
+
+    display:none;
+
+
+    background:
+
+    linear-gradient(
+        rgba(0,0,0,.65),
+        rgba(0,0,0,.8)
+    ),
+
+    url("images/Brazel.jpg");
+
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+
+}
+
+
+
+
+.prediction-box{
+
+    width:100%;
+
+    max-width:1100px;
+
+    text-align:center;
+
+}
+
+
+
+.prediction-box h2{
+
+    color:#ffd700;
+
+    font-size:55px;
+
+    margin-bottom:20px;
+
+    text-shadow:0 0 25px gold;
+
+}
+
+
+
+.prediction-box>p{
+
+    font-size:25px;
+
+    margin-bottom:45px;
+
+}
+
+
+
+
+
+/* ================= كروت المنتخبات ================= */
+
+
+.teams{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:35px;
+
+}
+
+
+
+.team{
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(15px);
+
+    padding:35px;
+
+    border-radius:30px;
+
+    border:2px solid rgba(255,255,255,.25);
+
+    cursor:pointer;
+
+    transition:.4s;
+
+}
+
+
+
+.team:hover{
+
+    transform:translateY(-15px);
+
+    border-color:#ffd700;
+
+    box-shadow:0 0 35px gold;
+
+}
+
+
+
+.team img{
+
+    width:180px;
+
+    height:180px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:5px solid gold;
+
+    background:white;
+
+}
+
+
+
+.team h3{
+
+    margin-top:25px;
+
+    font-size:35px;
+
+}
+
+
+
+
+
+#voteMessage{
+
+    margin-top:40px;
+
+    font-size:30px;
+
+    color:#00ff88;
+
+    font-weight:bold;
+
+}
+
+
+
+
+/* ================= الموبايل ================= */
+
+
+@media(max-width:800px){
+
+
+    .teams{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    .welcome-box h1{
+
+        font-size:35px;
+
+    }
+
+
+    .prediction-box h2{
+
+        font-size:35px;
+
+    }
+
+
+    .team img{
+
+        width:140px;
+
+        height:140px;
+
+    }
+
+}

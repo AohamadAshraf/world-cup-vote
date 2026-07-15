@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>World Cup Champion Prediction</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- ================= صفحة الترحيب ================= -->
+
+<section id="welcome" class="page">
+
+
+    <div class="welcome-box">
+
+
+        <h1>
+            🏆 توقع بطل كأس العالم 2026
+        </h1>
+
+
+        <h2>
+            مرحباً بك في تحدي التوقع 🌍
+        </h2>
+
+
+        <p>
+            هل تستطيع توقع المنتخب الذي سيرفع كأس العالم؟
+            <br>
+            شارك بتوقعك الآن وشاهد اختيارك.
+        </p>
+
+
+        <div class="cup">
+
+            🏆
+
+        </div>
+
+
+        <button id="startBtn">
+
+            ابدأ التحدي 🚀
+
+        </button>
+
+
+    </div>
+
+
+</section>
+
+
+
+
+
+<!-- ================= صفحة إنشاء الحساب ================= -->
+
+
+<section id="register" class="page">
+
+
+    <div class="register-box">
+
+
+        <h2>
+            إنشاء حساب
+        </h2>
+
+
+        <p>
+            سجل بياناتك للمشاركة في التصويت
+        </p>
+
+
+
+        <form id="registerForm">
+
+
+            <input 
+            type="text" 
+            id="name"
+            placeholder="الاسم">
+
+
+            <input 
+            type="email"
+            id="email"
+            placeholder="البريد الإلكتروني">
+
+
+            <input 
+            type="password"
+            id="password"
+            placeholder="كلمة المرور">
+
+
+            <input 
+            type="password"
+            id="confirmPassword"
+            placeholder="تأكيد كلمة المرور">
+
+
+            <button type="submit">
+
+                إنشاء الحساب
+
+            </button>
+
+
+        </form>
+
+
+
+        <p id="registerMessage"></p>
+
+
+    </div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- ================= صفحة التوقع ================= -->
+
+
+<section id="prediction" class="page">
+
+
+    <div class="prediction-box">
+
+
+
+        <h2>
+            🏆 من سيرفع كأس العالم؟
+        </h2>
+
+
+        <p>
+            اختر المنتخب الذي تتوقع فوزه بالبطولة
+        </p>
+
+
+
+
+        <div class="teams">
+
+
+
+            <div class="team" data-team="إسبانيا">
+
+                <img src="images/spane.webp">
+
+                <h3>
+                    إسبانيا
+                </h3>
+
+            </div>
+
+
+
+
+
+            <div class="team" data-team="فرنسا">
+
+
+                <img src="images/frence.jpg">
+
+
+                <h3>
+                    فرنسا
+                </h3>
+
+
+            </div>
+
+
+
+
+
+            <div class="team" data-team="الأرجنتين">
+
+
+                <img src="images/Messi.webp">
+
+
+                <h3>
+                    الأرجنتين
+                </h3>
+
+
+            </div>
+
+
+
+
+
+            <div class="team" data-team="إنجلترا">
+
+
+                <img src="images/england.webp">
+
+
+                <h3>
+                    إنجلترا
+                </h3>
+
+
+            </div>
+
+
+
+        </div>
+
+
+
+        <div id="voteMessage"></div>
+
+
+
+    </div>
+
+
+</section>
+
+
+
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
